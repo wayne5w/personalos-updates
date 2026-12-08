@@ -2,6 +2,30 @@
   "helpers" : [
     {
       "arch" : "x86_64",
+      "executable" : "bin/pos-lpass",
+      "license" : "GPL-3.0-or-later",
+      "name" : "pos-lpass",
+      "sha256" : "03b21c6e449ea7360d6f97a284fa21239bdd5d45825dc2e4d19ddabb630d19b1",
+      "signature" : "RQviG3fVny+pxzN9qV+JXDzPPkOWdprS4X8cF9QZeNs/kAGRKNOxZUrBpxuOtsNUdurlz5BcBdubXDP0jsflAQ==",
+      "size" : 1928927,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-lpass-1.6.2.1",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-lpass-1.6.2.1/pos-lpass-1.6.2.1-x86_64.zip",
+      "version" : "1.6.2.1"
+    },
+    {
+      "arch" : "arm64",
+      "executable" : "bin/pos-lpass",
+      "license" : "GPL-3.0-or-later",
+      "name" : "pos-lpass",
+      "sha256" : "394c62d2b32196085aa23a9ca5e34825d2d5cd6570a2bad8a7242baa62cf9bf3",
+      "signature" : "1rOQH3gWkDq+JLsSf2hdSu1pJ/lEgXJHzOuKZlZ4JmpaeocmeiAmV2WX4KOFSnnQn0J+83jgOgedghnrasVVAQ==",
+      "size" : 2184787,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-lpass-1.6.2.1",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-lpass-1.6.2.1/pos-lpass-1.6.2.1-arm64.zip",
+      "version" : "1.6.2.1"
+    },
+    {
+      "arch" : "x86_64",
       "executable" : "bin/pos-telegram",
       "license" : "BSL-1.0",
       "name" : "pos-telegram",
