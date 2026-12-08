@@ -1,1 +1,55 @@
-{ "items": [] }
+{
+  "helpers" : [
+    {
+      "arch" : "x86_64",
+      "executable" : "bin/signal-cli",
+      "license" : "GPL-3.0-or-later",
+      "name" : "signal-cli",
+      "sha256" : "01d7c3e9acbd8a28e9987636b4f61fcc28a0d8c6fb69bab975da3e472bde9a2f",
+      "signature" : "w6EoPRBaUyTxaeXFe+l4HNCH7lw1O5GGscoAAkcLBltgJcnMfgsEzomaG1segSI2NOtlJu3mudOC/aA0x4VLCA==",
+      "size" : 149753243,
+      "sourceURL" : "https://github.com/AsamK/signal-cli/tree/v0.14.11",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-signal-cli-0.14.11/signal-cli-0.14.11-x86_64.zip",
+      "version" : "0.14.11"
+    },
+    {
+      "arch" : "arm64",
+      "executable" : "bin/signal-cli",
+      "license" : "GPL-3.0-or-later",
+      "name" : "signal-cli",
+      "sha256" : "39cb17ccd6821087878c32f11dc83d487ccae06ec2122d0dbfcc90e4a6180cf9",
+      "signature" : "zsF9wdFkKcwUIcdIwaEr34cu0Eur0U8BiAqIoDiS7sY7Sx4SiVR7/5L2Dlpkj0IvwFqHtOKd3es7/UfaPnYYAQ==",
+      "size" : 148621955,
+      "sourceURL" : "https://github.com/AsamK/signal-cli/tree/v0.14.11",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-signal-cli-0.14.11/signal-cli-0.14.11-arm64.zip",
+      "version" : "0.14.11"
+    },
+    {
+      "arch" : "x86_64",
+      "executable" : "bin/pos-whatsapp",
+      "license" : "GPL-3.0",
+      "name" : "pos-whatsapp",
+      "sha256" : "ab194ffe5ec08837ffb67db77203c508fee9fe11a9f4e9de5c618fa88864ad89",
+      "signature" : "L/geekO3alxFRAXMUw9kZ1kPPKofZZAEvdYvk5pGRXtjoq1STGLjAm8Dg5Zcpl7/wjcvVK2gUO0xt0l7/aUnCQ==",
+      "size" : 14172558,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-whatsapp-1.0.1",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-whatsapp-1.0.1/pos-whatsapp-1.0.1-x86_64.zip",
+      "version" : "1.0.1"
+    },
+    {
+      "arch" : "arm64",
+      "executable" : "bin/pos-whatsapp",
+      "license" : "GPL-3.0",
+      "name" : "pos-whatsapp",
+      "sha256" : "e0ef4456b7aa4c5b78726366b8bf1e8384d4d8495f99584d00de6b43083ee74a",
+      "signature" : "XerUimEVwUpiGMAm3NJdSxAsnVFu8+RzGpcqte8iX/visWTIhPRRsrDaHDMh/6B0yaiaeO/aEJ9t1Be0ZSiaBQ==",
+      "size" : 13141348,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-whatsapp-1.0.1",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-whatsapp-1.0.1/pos-whatsapp-1.0.1-arm64.zip",
+      "version" : "1.0.1"
+    }
+  ],
+  "items" : [
+
+  ]
+}
