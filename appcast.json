@@ -2,6 +2,30 @@
   "helpers" : [
     {
       "arch" : "x86_64",
+      "executable" : "bin/pos-telegram",
+      "license" : "BSL-1.0",
+      "name" : "pos-telegram",
+      "sha256" : "f61951178134aba6f723cdf53852c7c61e40d76f28d4feb530913406b376a65e",
+      "signature" : "7hiG3xI+cxOydQCM9xfxYb4gnZ3HL8SzDW0Ppi+TIlQjFN0qCuXCl67bWGBQ1hoQGGfPGH1YXnymWjhmB0xUDQ==",
+      "size" : 16111076,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-telegram-v1.8.71",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-telegram-v1.8.71/pos-telegram-v1.8.71-x86_64.zip",
+      "version" : "v1.8.71"
+    },
+    {
+      "arch" : "arm64",
+      "executable" : "bin/pos-telegram",
+      "license" : "BSL-1.0",
+      "name" : "pos-telegram",
+      "sha256" : "626ffad3b29c52ce992cae36c49841f9d5e78f12441904bfe80c2f8640238eee",
+      "signature" : "C+j4fsNpZ/i50wfdNUgnQH57cDjZRiqgJCMIK0NHPYTWgd6ExI5u7rsQMo1y5UAOBoJ3guKQlVXqMKxznSyrBg==",
+      "size" : 15014979,
+      "sourceURL" : "https://github.com/wayne5w/personalos-helpers/releases/tag/pos-telegram-v1.8.71",
+      "url" : "https://github.com/wayne5w/personalos-updates/releases/download/helper-pos-telegram-v1.8.71/pos-telegram-v1.8.71-arm64.zip",
+      "version" : "v1.8.71"
+    },
+    {
+      "arch" : "x86_64",
       "executable" : "bin/signal-cli",
       "license" : "GPL-3.0-or-later",
       "name" : "signal-cli",
